@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "TechSmart Presenter",
+  "version": "1.0",
+  "description": "Automatically separates TechSmart LEFT and RIGHT presentation tabs and places them on the projector.",
+  "permissions": [
+    "tabs",
+    "system.display"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
